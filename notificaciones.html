@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Notificaciones - On LincesConnect">
+    <title>Notificaciones - On LincesConnect</title>
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="main-header">
+        <div class="header-content">
+            <a href="index.html" class="logo" style="text-decoration: none;">
+                <svg class="logo-icon" width="50" height="50" viewBox="0 0 50 50" fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M25 5L15 15L10 20L15 25L20 30L15 35L10 30L5 35L10 40L15 45L25 35L35 45L40 40L45 35L40 30L35 35L30 30L35 25L40 20L35 15L25 5Z"
+                        fill="#00FF88" />
+                    <circle cx="18" cy="20" r="2" fill="#1A1A1A" />
+                    <circle cx="32" cy="20" r="2" fill="#1A1A1A" />
+                </svg>
+                <div class="logo-text">
+                    <span class="logo-on">On Linces</span><span class="logo-connect">Connect</span>
+                </div>
+            </a>
+
+            <div class="search-container">
+                <svg class="search-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                    <circle cx="8" cy="8" r="6" stroke="#00FF88" stroke-width="2" />
+                    <path d="M12 12L17 17" stroke="#00FF88" stroke-width="2" stroke-linecap="round" />
+                </svg>
+                <input type="search" class="search-input" placeholder="Buscar tutores, recursos o cursos...">
+            </div>
+
+            <nav class="header-nav">
+                <div class="profile-menu-container">
+                    <button class="icon-button" aria-label="Perfil de usuario" id="userProfileTrigger">
+                        <svg width="40" height="40" viewBox="0 0 40 40">
+                            <circle cx="20" cy="20" r="18" fill="#2A2A2A" stroke="#00FF88" stroke-width="2" />
+                            <circle cx="20" cy="16" r="6" fill="#00FF88" />
+                            <path d="M10 32C10 26 14 24 20 24C26 24 30 26 30 32" stroke="#00FF88" stroke-width="2"
+                                stroke-linecap="round" />
+                        </svg>
+                    </button>
+                    <!-- Custom Profile Menu -->
+                    <div class="card profile-menu-card" id="userProfileMenu">
+                        <ul class="list">
+                            <a href="perfil-usuario.html" class="element">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="lucide lucide-user">
+                                    <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+                                    <circle cx="12" cy="7" r="4" />
+                                </svg>
+                                <span class="label">Mi Perfil</span>
+                            </a>
+                            <a href="#" class="element">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="lucide lucide-settings">
+                                    <path
+                                        d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.09a2 2 0 0 1-1-1.74v-.51a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z" />
+                                    <circle cx="12" cy="12" r="3" />
+                                </svg>
+                                <span class="label">Configuración</span>
+                            </a>
+                        </ul>
+                        <div class="separator"></div>
+                        <ul class="list">
+                            <a href="login.html" class="element delete">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="lucide lucide-log-out">
+                                    <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
+                                    <polyline points="16 17 21 12 16 7" />
+                                    <line x1="21" x2="9" y1="12" y2="12" />
+                                </svg>
+                                <span class="label">Cerrar Sesión</span>
+                            </a>
+                        </ul>
+                    </div>
+                </div>
+                <button class="icon-button notification-button" aria-label="Notificaciones">
+                    <svg width="24" height="24" viewBox="0 0 24 24">
+                        <path
+                            d="M12 2C11 2 10 3 10 4V5C7 6 5 8 5 11V16L3 18V19H21V18L19 16V11C19 8 17 6 14 5V4C14 3 13 2 12 2Z"
+                            fill="#00FF88" />
+                        <circle cx="12" cy="21" r="2" fill="#00FF88" />
+                    </svg>
+                    <span class="notification-badge">3</span>
+                </button>
+                <div class="user-dropdown">
+                    <span class="user-greeting">Hola, <strong>[Usuario]</strong></span>
+                    <svg class="dropdown-arrow" width="12" height="8" viewBox="0 0 12 8">
+                        <path d="M1 1L6 6L11 1" stroke="#00FF88" stroke-width="2" fill="none" />
+                    </svg>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <div style="max-width: 900px; margin: 2rem auto; padding: 0 2rem;">
+
+        <!-- Header de la Página -->
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+            <div>
+                <h1 class="section-title" style="margin-bottom: 0.5rem;">Notificaciones</h1>
+                <p style="color: var(--color-text-secondary);">Tienes 3 notificaciones sin leer</p>
+            </div>
+            <button class="nav-item" style="padding: 0.75rem 1.5rem; cursor: pointer;">
+                Marcar todas como leídas
+            </button>
+        </div>
+
+        <!-- Filtros -->
+        <div style="display: flex; gap: 1rem; margin-bottom: 2rem; flex-wrap: wrap;">
+            <button class="session-button" style="padding: 0.5rem 1rem; font-size: 0.9rem;">
+                Todas (8)
+            </button>
+            <button class="nav-item" style="padding: 0.5rem 1rem; font-size: 0.9rem; cursor: pointer;">
+                Sin leer (3)
+            </button>
+            <button class="nav-item" style="padding: 0.5rem 1rem; font-size: 0.9rem; cursor: pointer;">
+                Sesiones (4)
+            </button>
+            <button class="nav-item" style="padding: 0.5rem 1rem; font-size: 0.9rem; cursor: pointer;">
+                Logros (2)
+            </button>
+            <button class="nav-item" style="padding: 0.5rem 1rem; font-size: 0.9rem; cursor: pointer;">
+                Sistema (2)
+            </button>
+        </div>
+
+        <!-- Lista de Notificaciones -->
+        <div style="display: flex; flex-direction: column; gap: 1rem;">
+
+            <!-- Notificación 1 - Sin leer -->
+            <div class="session-card" style="border-left: 4px solid var(--color-primary); position: relative;">
+                <!-- Indicador de no leída -->
+                <div
+                    style="position: absolute; top: 1.5rem; right: 1.5rem; width: 12px; height: 12px; background: var(--color-primary); border-radius: 50%;">
+                </div>
+
+                <div style="display: flex; gap: 1rem;">
+                    <div style="flex-shrink: 0;">
+                        <div
+                            style="width: 50px; height: 50px; border-radius: 50%; background: var(--color-bg-card); display: flex; align-items: center; justify-content: center;">
+                            <svg width="24" height="24" viewBox="0 0 24 24">
+                                <rect x="4" y="6" width="16" height="14" rx="2" fill="none" stroke="#00FF88"
+                                    stroke-width="2" />
+                                <path d="M4 10H20M8 2V6M16 2V6" stroke="#00FF88" stroke-width="2" />
+                            </svg>
+                        </div>
+                    </div>
+
+                    <div style="flex: 1;">
+                        <div
+                            style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 0.5rem;">
+                            <h3 style="color: var(--color-text-primary); font-size: 1rem; font-weight: 700; margin: 0;">
+                                Recordatorio de Sesión
+                            </h3>
+                            <span style="color: var(--color-text-muted); font-size: 0.85rem;">Hace 15 min</span>
+                        </div>
+
+                        <p style="color: var(--color-text-secondary); margin: 0 0 1rem 0; line-height: 1.6;">
+                            Tu sesión de <strong>Programación en Python</strong> con <strong>Dra. Ana García</strong>
+                            comienza en 2 horas.
+                        </p>
+
+                        <div style="display: flex; gap: 0.75rem;">
+                            <a href="tutorias.html" class="session-button"
+                                style="padding: 0.5rem 1rem; font-size: 0.85rem; text-decoration: none;">
+                                Ver Detalles
+                            </a>
+                            <button class="nav-item" style="padding: 0.5rem 1rem; font-size: 0.85rem; cursor: pointer;">
+                                Unirse al Meet
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Notificación 2 - Sin leer -->
+            <div class="session-card" style="border-left: 4px solid var(--color-primary); position: relative;">
+                <div
+                    style="position: absolute; top: 1.5rem; right: 1.5rem; width: 12px; height: 12px; background: var(--color-primary); border-radius: 50%;">
+                </div>
+
+                <div style="display: flex; gap: 1rem;">
+                    <div style="flex-shrink: 0;">
+                        <div
+                            style="width: 50px; height: 50px; border-radius: 50%; background: var(--color-bg-card); display: flex; align-items: center; justify-content: center;">
+                            <svg width="24" height="24" viewBox="0 0 24 24">
+                                <path d="M12 2L14 9L21 9L15 14L17 21L12 17L7 21L9 14L3 9L10 9L12 2Z" fill="none"
+                                    stroke="#00FF88" stroke-width="2" />
+                            </svg>
+                        </div>
+                    </div>
+
+                    <div style="flex: 1;">
+                        <div
+                            style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 0.5rem;">
+                            <h3 style="color: var(--color-text-primary); font-size: 1rem; font-weight: 700; margin: 0;">
+                                ¡Nuevo Logro Desbloqueado!
+                            </h3>
+                            <span style="color: var(--color-text-muted); font-size: 0.85rem;">Hace 2 horas</span>
+                        </div>
+
+                        <p style="color: var(--color-text-secondary); margin: 0 0 1rem 0; line-height: 1.6;">
+                            Felicidades! Has desbloqueado el logro <strong>"Sabiduría Constante"</strong> por mantener
+                            una racha de 30 días.
+                        </p>
+
+                        <div
+                            style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.5rem 1rem; background: var(--color-bg-card); border-radius: var(--radius-sm);">
+                            <svg width="20" height="20" viewBox="0 0 20 20">
+                                <path d="M10 2L12 8L18 8L13 12L15 18L10 14L5 18L7 12L2 8L8 8L10 2Z" fill="#00FF88" />
+                            </svg>
+                            <span style="color: var(--color-primary); font-weight: 700;">+150 XP</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Notificación 3 - Sin leer -->
+            <div class="session-card" style="border-left: 4px solid var(--color-primary); position: relative;">
+                <div
+                    style="position: absolute; top: 1.5rem; right: 1.5rem; width: 12px; height: 12px; background: var(--color-primary); border-radius: 50%;">
+                </div>
+
+                <div style="display: flex; gap: 1rem;">
+                    <div style="flex-shrink: 0;">
+                        <div
+                            style="width: 50px; height: 50px; border-radius: 50%; background: var(--color-bg-card); display: flex; align-items: center; justify-content: center;">
+                            <svg width="24" height="24" viewBox="0 0 24 24">
+                                <circle cx="12" cy="12" r="10" fill="none" stroke="#00FF88" stroke-width="2" />
+                                <circle cx="12" cy="8" r="2" fill="#00FF88" />
+                                <path d="M8 18C8 15 9.5 14 12 14C14.5 14 16 15 16 18" stroke="#00FF88"
+                                    stroke-width="2" />
+                            </svg>
+                        </div>
+                    </div>
+
+                    <div style="flex: 1;">
+                        <div
+                            style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 0.5rem;">
+                            <h3 style="color: var(--color-text-primary); font-size: 1rem; font-weight: 700; margin: 0;">
+                                Nueva Solicitud de Sesión
+                            </h3>
+                            <span style="color: var(--color-text-muted); font-size: 0.85rem;">Hace 3 horas</span>
+                        </div>
+
+                        <p style="color: var(--color-text-secondary); margin: 0 0 1rem 0; line-height: 1.6;">
+                            <strong>Carlos M.</strong> ha solicitado una sesión de <strong>Cálculo Integral</strong>
+                            para el Viernes 23 a las 4:00 PM.
+                        </p>
+
+                        <div style="display: flex; gap: 0.75rem;">
+                            <button class="session-button" style="padding: 0.5rem 1rem; font-size: 0.85rem;">
+                                Aceptar
+                            </button>
+                            <button class="nav-item" style="padding: 0.5rem 1rem; font-size: 0.85rem; cursor: pointer;">
+                                Rechazar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Notificación 4 - Leída -->
+            <div class="session-card" style="opacity: 0.7;">
+                <div style="display: flex; gap: 1rem;">
+                    <div style="flex-shrink: 0;">
+                        <div
+                            style="width: 50px; height: 50px; border-radius: 50%; background: var(--color-bg-card); display: flex; align-items: center; justify-content: center;">
+                            <svg width="24" height="24" viewBox="0 0 24 24">
+                                <path d="M3 10L8 15L21 5" stroke="#00FF88" stroke-width="2" fill="none" />
+                            </svg>
+                        </div>
+                    </div>
+
+                    <div style="flex: 1;">
+                        <div
+                            style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 0.5rem;">
+                            <h3 style="color: var(--color-text-primary); font-size: 1rem; font-weight: 700; margin: 0;">
+                                Sesión Completada
+                            </h3>
+                            <span style="color: var(--color-text-muted); font-size: 0.85rem;">Ayer</span>
+                        </div>
+
+                        <p style="color: var(--color-text-secondary); margin: 0; line-height: 1.6;">
+                            Tu sesión de <strong>Química Orgánica</strong> ha sido completada. ¿Te gustaría calificar al
+                            tutor?
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Notificación 5 - Leída -->
+            <div class="session-card" style="opacity: 0.7;">
+                <div style="display: flex; gap: 1rem;">
+                    <div style="flex-shrink: 0;">
+                        <div
+                            style="width: 50px; height: 50px; border-radius: 50%; background: var(--color-bg-card); display: flex; align-items: center; justify-content: center;">
+                            <svg width="24" height="24" viewBox="0 0 24 24">
+                                <rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="#00FF88"
+                                    stroke-width="2" />
+                                <path d="M3 9H21M7 5V9M17 5V9" stroke="#00FF88" stroke-width="2" />
+                            </svg>
+                        </div>
+                    </div>
+
+                    <div style="flex: 1;">
+                        <div
+                            style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 0.5rem;">
+                            <h3 style="color: var(--color-text-primary); font-size: 1rem; font-weight: 700; margin: 0;">
+                                Sesión Confirmada
+                            </h3>
+                            <span style="color: var(--color-text-muted); font-size: 0.85rem;">Hace 2 días</span>
+                        </div>
+
+                        <p style="color: var(--color-text-secondary); margin: 0; line-height: 1.6;">
+                            <strong>Mtro. Juan Pérez</strong> confirmó tu sesión de Cálculo Integral para el Viernes 25
+                            a las 10:00 AM.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <p>&copy; 2024 On LincesConnect. Todos los derechos reservados.</p>
+        <nav class="footer-nav">
+            <a href="index.html">Inicio</a>
+            <a href="terminos.html">Términos de uso</a>
+            <a href="privacidad.html">Política de privacidad</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

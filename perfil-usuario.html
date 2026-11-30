@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mi Perfil - On LincesConnect">
+    <title>Mi Perfil - On LincesConnect</title>
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="main-header">
+        <div class="header-content">
+            <a href="index.html" class="logo" style="text-decoration: none;">
+                <svg class="logo-icon" width="50" height="50" viewBox="0 0 50 50" fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M25 5L15 15L10 20L15 25L20 30L15 35L10 30L5 35L10 40L15 45L25 35L35 45L40 40L45 35L40 30L35 35L30 30L35 25L40 20L35 15L25 5Z"
+                        fill="#00FF88" />
+                    <circle cx="18" cy="20" r="2" fill="#1A1A1A" />
+                    <circle cx="32" cy="20" r="2" fill="#1A1A1A" />
+                </svg>
+                <div class="logo-text">
+                    <span class="logo-on">On Linces</span><span class="logo-connect">Connect</span>
+                </div>
+            </a>
+
+            <div class="search-container">
+                <svg class="search-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                    <circle cx="8" cy="8" r="6" stroke="#00FF88" stroke-width="2" />
+                    <path d="M12 12L17 17" stroke="#00FF88" stroke-width="2" stroke-linecap="round" />
+                </svg>
+                <input type="search" class="search-input" placeholder="Buscar tutores, recursos o cursos...">
+            </div>
+
+            <nav class="header-nav">
+                <div class="profile-menu-container">
+                    <button class="icon-button" aria-label="Perfil de usuario" id="userProfileTrigger">
+                        <svg width="40" height="40" viewBox="0 0 40 40">
+                            <circle cx="20" cy="20" r="18" fill="#2A2A2A" stroke="#00FF88" stroke-width="2" />
+                            <circle cx="20" cy="16" r="6" fill="#00FF88" />
+                            <path d="M10 32C10 26 14 24 20 24C26 24 30 26 30 32" stroke="#00FF88" stroke-width="2"
+                                stroke-linecap="round" />
+                        </svg>
+                    </button>
+                    <!-- Custom Profile Menu -->
+                    <div class="card profile-menu-card" id="userProfileMenu">
+                        <ul class="list">
+                            <a href="perfil-usuario.html" class="element">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="lucide lucide-user">
+                                    <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+                                    <circle cx="12" cy="7" r="4" />
+                                </svg>
+                                <span class="label">Mi Perfil</span>
+                            </a>
+                            <a href="#" class="element">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="lucide lucide-settings">
+                                    <path
+                                        d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.09a2 2 0 0 1-1-1.74v-.51a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z" />
+                                    <circle cx="12" cy="12" r="3" />
+                                </svg>
+                                <span class="label">Configuración</span>
+                            </a>
+                        </ul>
+                        <div class="separator"></div>
+                        <ul class="list">
+                            <a href="login.html" class="element delete">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="lucide lucide-log-out">
+                                    <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
+                                    <polyline points="16 17 21 12 16 7" />
+                                    <line x1="21" x2="9" y1="12" y2="12" />
+                                </svg>
+                                <span class="label">Cerrar Sesión</span>
+                            </a>
+                        </ul>
+                    </div>
+                </div>
+                <button class="icon-button notification-button" aria-label="Notificaciones">
+                    <svg width="24" height="24" viewBox="0 0 24 24">
+                        <path
+                            d="M12 2C11 2 10 3 10 4V5C7 6 5 8 5 11V16L3 18V19H21V18L19 16V11C19 8 17 6 14 5V4C14 3 13 2 12 2Z"
+                            fill="#00FF88" />
+                        <circle cx="12" cy="21" r="2" fill="#00FF88" />
+                    </svg>
+                    <span class="notification-badge">3</span>
+                </button>
+                <div class="user-dropdown">
+                    <span class="user-greeting">Hola, <strong>[Usuario]</strong></span>
+                    <svg class="dropdown-arrow" width="12" height="8" viewBox="0 0 12 8">
+                        <path d="M1 1L6 6L11 1" stroke="#00FF88" stroke-width="2" fill="none" />
+                    </svg>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <!-- Sidebar de Navegación -->
+        <aside class="sidebar">
+            <h2 class="sidebar-title">Mi Cuenta</h2>
+
+            <nav class="sidebar-nav">
+                <a href="#" class="nav-item" style="border-color: var(--color-primary);">
+                    <svg class="nav-icon" width="60" height="60" viewBox="0 0 60 60">
+                        <circle cx="30" cy="25" r="10" fill="none" stroke="#00FF88" stroke-width="2" />
+                        <path d="M15 50C15 40 21 35 30 35C39 35 45 40 45 50" stroke="#00FF88" stroke-width="2" />
+                    </svg>
+                    <span class="nav-label">Información Personal</span>
+                </a>
+
+                <a href="configuracion.html" class="nav-item">
+                    <svg class="nav-icon" width="60" height="60" viewBox="0 0 60 60">
+                        <circle cx="30" cy="30" r="8" fill="none" stroke="#00FF88" stroke-width="2" />
+                        <path d="M30 15V20M30 40V45M45 30H40M20 30H15M40 20L37 23M23 37L20 40M40 40L37 37M23 23L20 20"
+                            stroke="#00FF88" stroke-width="2" />
+                    </svg>
+                    <span class="nav-label">Configuración</span>
+                </a>
+            </nav>
+        </aside>
+
+        <!-- Contenido Principal -->
+        <main class="main-content">
+            <h1 class="section-title" style="margin-bottom: 2rem;">Mi Perfil</h1>
+
+            <form id="profileForm" action="api/actualizar_perfil.php" method="POST" enctype="multipart/form-data">
+
+                <!-- Foto de Perfil -->
+                <div class="session-card" style="margin-bottom: 2rem;">
+                    <h2 class="session-title" style="margin-bottom: 1.5rem;">Foto de Perfil</h2>
+
+                    <div style="display: flex; align-items: center; gap: 2rem;">
+                        <div
+                            style="width: 120px; height: 120px; border-radius: 50%; background: var(--color-bg-card); display: flex; align-items: center; justify-content: center; border: 4px solid var(--color-primary);">
+                            <svg width="60" height="60" viewBox="0 0 60 60">
+                                <circle cx="30" cy="22" r="12" fill="#00FF88" />
+                                <path d="M12 52C12 42 19 38 30 38C41 38 48 42 48 52" stroke="#00FF88"
+                                    stroke-width="4" />
+                            </svg>
+                        </div>
+
+                        <div style="flex: 1;">
+                            <p style="color: var(--color-text-secondary); margin-bottom: 1rem;">
+                                Sube una foto de perfil en formato JPG o PNG. Tamaño máximo: 5MB
+                            </p>
+                            <div style="display: flex; gap: 1rem;">
+                                <label class="session-button" style="cursor: pointer;">
+                                    <input type="file" name="avatar" accept="image/*" style="display: none;">
+                                    Subir Foto
+                                </label>
+                                <button type="button" class="nav-item"
+                                    style="padding: 0.875rem 1.5rem; cursor: pointer;">
+                                    Eliminar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Información Personal -->
+                <div class="session-card" style="margin-bottom: 2rem;">
+                    <h2 class="session-title" style="margin-bottom: 1.5rem;">Información Personal</h2>
+
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+                        <!-- Nombre Completo -->
+                        <div style="grid-column: 1 / -1;">
+                            <label
+                                style="display: block; color: var(--color-text-primary); font-weight: 600; margin-bottom: 0.5rem;">
+                                Nombre Completo *
+                            </label>
+                            <input type="text" name="full_name" class="search-input" value="[Nombre del Usuario]"
+                                required style="width: 100%; padding: 0.875rem 1rem;">
+                        </div>
+
+                        <!-- Email (read-only) -->
+                        <div>
+                            <label
+                                style="display: block; color: var(--color-text-primary); font-weight: 600; margin-bottom: 0.5rem;">
+                                Correo Electrónico
+                            </label>
+                            <input type="email" name="email" class="search-input" value="usuario@email.com" readonly
+                                style="width: 100%; padding: 0.875rem 1rem; opacity: 0.6; cursor: not-allowed;">
+                            <small style="color: var(--color-text-muted); font-size: 0.85rem;">No se puede
+                                modificar</small>
+                        </div>
+
+                        <!-- Teléfono -->
+                        <div>
+                            <label
+                                style="display: block; color: var(--color-text-primary); font-weight: 600; margin-bottom: 0.5rem;">
+                                Teléfono
+                            </label>
+                            <input type="tel" name="phone" class="search-input" placeholder="+52 461 123 4567"
+                                style="width: 100%; padding: 0.875rem 1rem;">
+                        </div>
+
+                        <!-- Fecha de Nacimiento -->
+                        <div>
+                            <label
+                                style="display: block; color: var(--color-text-primary); font-weight: 600; margin-bottom: 0.5rem;">
+                                Fecha de Nacimiento
+                            </label>
+                            <input type="date" name="birth_date" class="search-input"
+                                style="width: 100%; padding: 0.875rem 1rem;">
+                        </div>
+
+                        <!-- País -->
+                        <div>
+                            <label
+                                style="display: block; color: var(--color-text-primary); font-weight: 600; margin-bottom: 0.5rem;">
+                                País
+                            </label>
+                            <select name="country" class="search-input" style="width: 100%; padding: 0.875rem 1rem;">
+                                <option value="">Selecciona un país</option>
+                                <option value="MX" selected>México</option>
+                                <option value="US">Estados Unidos</option>
+                                <option value="ES">España</option>
+                                <option value="CO">Colombia</option>
+                                <option value="AR">Argentina</option>
+                            </select>
+                        </div>
+
+                        <!-- Biografía -->
+                        <div style="grid-column: 1 / -1;">
+                            <label
+                                style="display: block; color: var(--color-text-primary); font-weight: 600; margin-bottom: 0.5rem;">
+                                Biografía
+                            </label>
+                            <textarea name="bio" class="search-input" rows="4" placeholder="Cuéntanos sobre ti..."
+                                style="width: 100%; padding: 0.875rem 1rem; resize: vertical;"></textarea>
+                            <small style="color: var(--color-text-muted); font-size: 0.85rem;">Máximo 500
+                                caracteres</small>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Si es Tutor: Información Adicional -->
+                <div class="session-card" style="margin-bottom: 2rem; display: none;" id="tutorSection">
+                    <h2 class="session-title" style="margin-bottom: 1.5rem;">Información como Tutor</h2>
+
+                    <div style="display: grid; gap: 1.5rem;">
+                        <!-- Especialidades -->
+                        <div>
+                            <label
+                                style="display: block; color: var(--color-text-primary); font-weight: 600; margin-bottom: 0.5rem;">
+                                Especialidades *
+                            </label>
+                            <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.5rem;">
+                                <label
+                                    style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.5rem 1rem; background: var(--color-bg-card); border-radius: var(--radius-sm); cursor: pointer;">
+                                    <input type="checkbox" name="specialties[]" value="programacion">
+                                    <span>Programación</span>
+                                </label>
+                                <label
+                                    style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.5rem 1rem; background: var(--color-bg-card); border-radius: var(--radius-sm); cursor: pointer;">
+                                    <input type="checkbox" name="specialties[]" value="matematicas">
+                                    <span>Matemáticas</span>
+                                </label>
+                                <label
+                                    style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.5rem 1rem; background: var(--color-bg-card); border-radius: var(--radius-sm); cursor: pointer;">
+                                    <input type="checkbox" name="specialties[]" value="ciencias">
+                                    <span>Ciencias</span>
+                                </label>
+                                <label
+                                    style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.5rem 1rem; background: var(--color-bg-card); border-radius: var(--radius-sm); cursor: pointer;">
+                                    <input type="checkbox" name="specialties[]" value="idiomas">
+                                    <span>Idiomas</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Precio por Hora -->
+                        <div>
+                            <label
+                                style="display: block; color: var(--color-text-primary); font-weight: 600; margin-bottom: 0.5rem;">
+                                Precio por Hora (MXN) *
+                            </label>
+                            <input type="number" name="hourly_rate" class="search-input" placeholder="250" min="50"
+                                step="10" style="width: 100%; padding: 0.875rem 1rem;">
+                        </div>
+
+                        <!-- Experiencia -->
+                        <div>
+                            <label
+                                style="display: block; color: var(--color-text-primary); font-weight: 600; margin-bottom: 0.5rem;">
+                                Experiencia (años)
+                            </label>
+                            <input type="number" name="years_experience" class="search-input" placeholder="5" min="0"
+                                style="width: 100%; padding: 0.875rem 1rem;">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cambiar Contraseña -->
+                <div class="session-card" style="margin-bottom: 2rem;">
+                    <h2 class="session-title" style="margin-bottom: 1.5rem;">Cambiar Contraseña</h2>
+
+                    <div style="display: grid; gap: 1.5rem;">
+                        <div>
+                            <label
+                                style="display: block; color: var(--color-text-primary); font-weight: 600; margin-bottom: 0.5rem;">
+                                Contraseña Actual
+                            </label>
+                            <input type="password" name="current_password" class="search-input" placeholder="••••••••"
+                                style="width: 100%; padding: 0.875rem 1rem;">
+                        </div>
+
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+                            <div>
+                                <label
+                                    style="display: block; color: var(--color-text-primary); font-weight: 600; margin-bottom: 0.5rem;">
+                                    Nueva Contraseña
+                                </label>
+                                <input type="password" name="new_password" class="search-input" placeholder="••••••••"
+                                    minlength="8" style="width: 100%; padding: 0.875rem 1rem;">
+                            </div>
+
+                            <div>
+                                <label
+                                    style="display: block; color: var(--color-text-primary); font-weight: 600; margin-bottom: 0.5rem;">
+                                    Confirmar Nueva Contraseña
+                                </label>
+                                <input type="password" name="confirm_password" class="search-input"
+                                    placeholder="••••••••" minlength="8" style="width: 100%; padding: 0.875rem 1rem;">
+                            </div>
+                        </div>
+
+                        <small style="color: var(--color-text-muted); font-size: 0.85rem;">
+                            Deja estos campos en blanco si no deseas cambiar tu contraseña
+                        </small>
+                    </div>
+                </div>
+
+                <!-- Botones de Acción -->
+                <div style="display: flex; gap: 1rem; justify-content: flex-end;">
+                    <button type="button" class="nav-item" style="padding: 1rem 2rem; cursor: pointer;">
+                        Cancelar
+                    </button>
+                    <button type="submit" class="session-button" style="padding: 1rem 2rem;">
+                        <svg width="20" height="20" viewBox="0 0 20 20" style="margin-right: 0.5rem;">
+                            <path d="M3 10L8 15L17 5" stroke="#1A1A1A" stroke-width="2" fill="none"
+                                stroke-linecap="round" />
+                        </svg>
+                        Guardar Cambios
+                    </button>
+                </div>
+
+            </form>
+        </main>
+
+        <!-- Panel Lateral -->
+        <aside class="achievements-panel">
+            <h2 class="panel-title">Estadísticas</h2>
+
+            <div style="margin-bottom: 2rem;">
+                <div
+                    style="text-align: center; padding: 1.5rem; background: var(--color-bg-card); border-radius: var(--radius-md); margin-bottom: 1rem;">
+                    <div style="color: var(--color-text-muted); font-size: 0.9rem; margin-bottom: 0.25rem;">Nivel</div>
+                    <div style="color: var(--color-primary); font-size: 2.5rem; font-weight: 700;">12</div>
+                </div>
+
+                <div
+                    style="text-align: center; padding: 1.5rem; background: var(--color-bg-card); border-radius: var(--radius-md); margin-bottom: 1rem;">
+                    <div style="color: var(--color-text-muted); font-size: 0.9rem; margin-bottom: 0.25rem;">Total XP
+                    </div>
+                    <div style="color: var(--color-primary); font-size: 2.5rem; font-weight: 700;">2,450</div>
+                </div>
+
+                <div
+                    style="text-align: center; padding: 1.5rem; background: var(--color-bg-card); border-radius: var(--radius-md);">
+                    <div style="color: var(--color-text-muted); font-size: 0.9rem; margin-bottom: 0.25rem;">Sesiones
+                    </div>
+                    <div style="color: var(--color-primary); font-size: 2.5rem; font-weight: 700;">24</div>
+                </div>
+            </div>
+
+            <a href="logros.html" class="session-button"
+                style="width: 100%; text-align: center; text-decoration: none; display: block;">
+                Ver Mis Logros
+            </a>
+        </aside>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <p>&copy; 2024 On LincesConnect. Todos los derechos reservados.</p>
+        <nav class="footer-nav">
+            <a href="index.html">Inicio</a>
+            <a href="terminos.html">Términos de uso</a>
+            <a href="privacidad.html">Política de privacidad</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

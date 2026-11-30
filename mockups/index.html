@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="On LincesConnect - Plataforma de asesorías educativas en línea">
+    <title>On LincesConnect - Dashboard</title>
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="header-content">
+            <a href="index.html" class="logo" style="text-decoration: none;">
+                <svg class="logo-icon" width="50" height="50" viewBox="0 0 50 50" fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M25 5L15 15L10 20L15 25L20 30L15 35L10 30L5 35L10 40L15 45L25 35L35 45L40 40L45 35L40 30L35 35L30 30L35 25L40 20L35 15L25 5Z"
+                        fill="#00FF88" />
+                    <circle cx="18" cy="20" r="2" fill="#1A1A1A" />
+                    <circle cx="32" cy="20" r="2" fill="#1A1A1A" />
+                </svg>
+                <div class="logo-text">
+                    <span class="logo-on">On Linces</span><span class="logo-connect">Connect</span>
+                </div>
+            </a>
+
+            <div class="search-container">
+                <svg class="search-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                    <circle cx="8" cy="8" r="6" stroke="#00FF88" stroke-width="2" />
+                    <path d="M12 12L17 17" stroke="#00FF88" stroke-width="2" stroke-linecap="round" />
+                </svg>
+                <input type="search" class="search-input" placeholder="Buscar tutores, recursos o cursos...">
+            </div>
+
+            <nav class="header-nav">
+                <div class="profile-menu-container">
+                    <button class="icon-button" aria-label="Perfil de usuario" id="userProfileTrigger">
+                        <svg width="40" height="40" viewBox="0 0 40 40">
+                            <circle cx="20" cy="20" r="18" fill="#2A2A2A" stroke="#00FF88" stroke-width="2" />
+                            <circle cx="20" cy="16" r="6" fill="#00FF88" />
+                            <path d="M10 32C10 26 14 24 20 24C26 24 30 26 30 32" stroke="#00FF88" stroke-width="2"
+                                stroke-linecap="round" />
+                        </svg>
+                    </button>
+                    <!-- Custom Profile Menu -->
+                    <div class="card profile-menu-card" id="userProfileMenu">
+                        <ul class="list">
+                            <a href="perfil-usuario.html" class="element">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="lucide lucide-user">
+                                    <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+                                    <circle cx="12" cy="7" r="4" />
+                                </svg>
+                                <span class="label">Mi Perfil</span>
+                            </a>
+                            <a href="#" class="element">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="lucide lucide-settings">
+                                    <path
+                                        d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.09a2 2 0 0 1-1-1.74v-.51a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z" />
+                                    <circle cx="12" cy="12" r="3" />
+                                </svg>
+                                <span class="label">Configuración</span>
+                            </a>
+                        </ul>
+                        <div class="separator"></div>
+                        <ul class="list">
+                            <a href="login.php" class="element delete">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="lucide lucide-log-out">
+                                    <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
+                                    <polyline points="16 17 21 12 16 7" />
+                                    <line x1="21" x2="9" y1="12" y2="12" />
+                                </svg>
+                                <span class="label">Cerrar Sesión</span>
+                            </a>
+                        </ul>
+                    </div>
+                </div>
+                <button class="icon-button notification-button" aria-label="Notificaciones">
+                    <svg width="24" height="24" viewBox="0 0 24 24">
+                        <path
+                            d="M12 2C11 2 10 3 10 4V5C7 6 5 8 5 11V16L3 18V19H21V18L19 16V11C19 8 17 6 14 5V4C14 3 13 2 12 2Z"
+                            fill="#00FF88" />
+                        <circle cx="12" cy="21" r="2" fill="#00FF88" />
+                    </svg>
+                    <span class="notification-badge">3</span>
+                </button>
+                <div class="user-dropdown">
+                    <span class="user-greeting">Hola, <strong>[Usuario]</strong></span>
+                    <svg class="dropdown-arrow" width="12" height="8" viewBox="0 0 12 8">
+                        <path d="M1 1L6 6L11 1" stroke="#00FF88" stroke-width="2" fill="none" />
+                    </svg>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <!--barra lat-->
+        <aside class="sidebar">
+            <h2 class="sidebar-title">Menú Principal</h2>
+
+            <nav class="sidebar-nav">
+                <a href="tutorias.html" class="nav-item">
+                    <svg class="nav-icon" width="60" height="60" viewBox="0 0 60 60">
+                        <rect x="15" y="10" width="30" height="35" rx="2" fill="none" stroke="#00FF88"
+                            stroke-width="2" />
+                        <path d="M20 15H40M20 20H40M20 25H35" stroke="#00FF88" stroke-width="2" />
+                        <circle cx="45" cy="30" r="8" fill="none" stroke="#00FF88" stroke-width="2" />
+                        <path d="M50 35L55 40" stroke="#00FF88" stroke-width="2" />
+                    </svg>
+                    <span class="nav-label">Mis tutorías</span>
+                </a>
+
+                <a href="recursos.html" class="nav-item">
+                    <svg class="nav-icon" width="60" height="60" viewBox="0 0 60 60">
+                        <rect x="10" y="25" width="20" height="25" rx="2" fill="none" stroke="#00FF88"
+                            stroke-width="2" />
+                        <rect x="15" y="20" width="20" height="25" rx="2" fill="none" stroke="#00FF88"
+                            stroke-width="2" />
+                        <rect x="20" y="15" width="20" height="25" rx="2" fill="none" stroke="#00FF88"
+                            stroke-width="2" />
+                        <rect x="25" y="5" width="25" height="18" rx="2" fill="none" stroke="#00FF88"
+                            stroke-width="2" />
+                        <path d="M30 10H45M30 13H45M30 16H40" stroke="#00FF88" stroke-width="1.5" />
+                    </svg>
+                    <span class="nav-label">Recursos educativos</span>
+                </a>
+
+                <a href="logros.html" class="nav-item">
+                    <svg class="nav-icon" width="60" height="60" viewBox="0 0 60 60">
+                        <path d="M30 10L35 25L50 27L38 37L42 52L30 43L18 52L22 37L10 27L25 25L30 10Z" fill="none"
+                            stroke="#00FF88" stroke-width="2" />
+                        <circle cx="42" cy="15" r="5" fill="#00FF88" />
+                        <path d="M20 48Q25 52 30 52Q35 52 40 48" stroke="#00FF88" stroke-width="2" fill="none" />
+                    </svg>
+                    <span class="nav-label">Logros</span>
+                </a>
+            </nav>
+        </aside>
+
+        <!--cartas de la sesiones-->
+        <main class="main-content">
+            <h1 class="section-title">Próximas sesiones</h1>
+
+            <div class="sessions-grid">
+
+                <article class="session-card">
+                    <div class="session-header">
+                        <svg class="session-icon" width="50" height="50" viewBox="0 0 50 50">
+                            <rect x="10" y="10" width="30" height="30" rx="4" fill="none" stroke="#00FF88"
+                                stroke-width="2" />
+                            <path d="M15 20H35M15 25H35M15 30H30" stroke="#00FF88" stroke-width="2" />
+                            <text x="38" y="22" fill="#00FF88" font-size="16" font-family="monospace">&lt;/&gt;</text>
+                        </svg>
+                        <h2 class="session-title">Programación en Python.</h2>
+                    </div>
+
+                    <div class="session-info">
+                        <p class="session-tutor"><strong>Tutor:</strong> Dra. Ana García</p>
+                        <p class="session-date">Jueves, 24 de Octubre, 15:00 - 17:30</p>
+                        <div class="session-status">
+                            <span class="status-label">Estado:</span>
+                            <span class="status-badge status-pending">Pendiente</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 75%;"></div>
+                        </div>
+                    </div>
+
+                    <a href="#" class="session-button">
+                        <svg width="20" height="20" viewBox="0 0 20 20">
+                            <circle cx="10" cy="10" r="8" fill="#00FF88" />
+                            <path d="M8 6L14 10L8 14V6Z" fill="#1A1A1A" />
+                        </svg>
+                        Unirse al Meet
+                        <span class="session-time">Comienza en 2h 15m</span>
+                    </a>
+                </article>
+
+                <article class="session-card">
+                    <div class="session-header">
+                        <svg class="session-icon" width="50" height="50" viewBox="0 0 50 50">
+                            <path d="M15 10Q15 25 25 25Q35 25 35 40" stroke="#00FF88" stroke-width="3" fill="none" />
+                            <text x="20" y="30" fill="#00FF88" font-size="20">∫</text>
+                        </svg>
+                        <h3 class="session-title">Cálculo Integral</h3>
+                    </div>
+
+                    <div class="session-info">
+                        <p class="session-tutor"><strong>Tutor:</strong> Mtro. Juan Pérez</p>
+                        <p class="session-date">Viernes, 25 de Octubre, 10:00 - 11:30</p>
+                        <div class="session-status">
+                            <span class="status-label">Estado:</span>
+                            <span class="status-badge status-confirmed">Confirmado</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 100%;"></div>
+                        </div>
+                    </div>
+
+                    <a href="#" class="session-button">
+                        <svg width="20" height="20" viewBox="0 0 20 20">
+                            <circle cx="10" cy="10" r="8" fill="#00FF88" />
+                            <path d="M8 6L14 10L8 14V6Z" fill="#1A1A1A" />
+                        </svg>
+                        Unirse al Meet
+                        <span class="session-time">Comienza en 1d 20h</span>
+                    </a>
+                </article>
+
+                <article class="session-card">
+                    <div class="session-header">
+                        <svg class="session-icon" width="50" height="50" viewBox="0 0 50 50">
+                            <path d="M15 10Q15 25 25 25Q35 25 35 40" stroke="#00FF88" stroke-width="3" fill="none" />
+                            <text x="20" y="30" fill="#00FF88" font-size="20">∫</text>
+                        </svg>
+                        <h3 class="session-title">Cálculo Integral</h3>
+                    </div>
+
+                    <div class="session-info">
+                        <p class="session-tutor"><strong>Tutor:</strong> Mtro. Juan Pérez</p>
+                        <p class="session-date">Viernes, 25 de Octubre, 10:00 - 11:30</p>
+                        <div class="session-status">
+                            <span class="status-label">Estado:</span>
+                            <span class="status-badge status-confirmed">Confirmado</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 60%;"></div>
+                        </div>
+                    </div>
+
+                    <a href="#" class="session-button">
+                        <svg width="20" height="20" viewBox="0 0 20 20">
+                            <circle cx="10" cy="10" r="8" fill="#00FF88" />
+                            <path d="M8 6L14 10L8 14V6Z" fill="#1A1A1A" />
+                        </svg>
+                        Unirse al Meet
+                        <span class="session-time">Comienza en 1d 20h</span>
+                    </a>
+                </article>
+
+                <article class="session-card">
+                    <div class="session-header">
+                        <svg class="session-icon" width="50" height="50" viewBox="0 0 50 50">
+                            <circle cx="25" cy="15" r="5" fill="none" stroke="#00FF88" stroke-width="2" />
+                            <circle cx="15" cy="30" r="5" fill="none" stroke="#00FF88" stroke-width="2" />
+                            <circle cx="35" cy="30" r="5" fill="none" stroke="#00FF88" stroke-width="2" />
+                            <line x1="25" y1="20" x2="20" y2="25" stroke="#00FF88" stroke-width="2" />
+                            <line x1="25" y1="20" x2="30" y2="25" stroke="#00FF88" stroke-width="2" />
+                            <path d="M20 35L30 35" stroke="#00FF88" stroke-width="2" />
+                        </svg>
+                        <h3 class="session-title">Química Orgánica</h3>
+                    </div>
+
+                    <div class="session-info">
+                        <p class="session-tutor"><strong>Tutor:</strong> Lic. Sofía Ramírez</p>
+                        <p class="session-date">Sábado, 28 de Octubre, 12:00 - 13:30</p>
+                        <div class="session-status">
+                            <span class="status-label">Estado:</span>
+                            <span class="status-badge status-pending">Pendiente</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 40%;"></div>
+                        </div>
+                    </div>
+
+                    <a href="#" class="session-button">
+                        <svg width="20" height="20" viewBox="0 0 20 20">
+                            <circle cx="10" cy="10" r="8" fill="#00FF88" />
+                            <path d="M8 6L14 10L8 14V6Z" fill="#1A1A1A" />
+                        </svg>
+                        Unirse al Meet
+                        <span class="session-time">Comienza en 2d 22h</span>
+                    </a>
+                </article>
+            </div>
+        </main>
+
+        <!--panel de los logros-->
+        <aside class="achievements-panel">
+            <h2 class="panel-title">Mis Logros</h2>
+
+            <div class="achievements-list">
+                <!--los logros aqui-->
+                <article class="achievement-item">
+                    <div class="achievement-icon achievement-icon-1">
+                        <svg width="60" height="60" viewBox="0 0 60 60">
+                            <circle cx="30" cy="30" r="24" fill="#00FF88" opacity="0.2" />
+                            <path d="M30 15L35 25L45 26L37 33L39 43L30 37L21 43L23 33L15 26L25 25L30 15Z"
+                                fill="#00FF88" />
+                        </svg>
+                    </div>
+                    <div class="achievement-content">
+                        <h3 class="achievement-title">Guardián del Código</h3>
+                        <p class="achievement-description">Completaste 10 sesiones de programación</p>
+                        <div class="achievement-progress">
+                            <div class="progress-bar-small">
+                                <div class="progress-fill-small" style="width: 100%;"></div>
+                            </div>
+                            <span class="progress-text">10/10</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="achievement-item">
+                    <div class="achievement-icon achievement-icon-2">
+                        <svg width="60" height="60" viewBox="0 0 60 60">
+                            <circle cx="30" cy="30" r="24" fill="#00FF88" opacity="0.2" />
+                            <rect x="20" y="15" width="20" height="25" rx="2" fill="none" stroke="#00FF88"
+                                stroke-width="2" />
+                            <circle cx="30" cy="27" r="8" fill="none" stroke="#00FF88" stroke-width="2" />
+                            <path d="M30 35V40" stroke="#00FF88" stroke-width="2" />
+                        </svg>
+                    </div>
+                    <div class="achievement-content">
+                        <h3 class="achievement-title">Sabiduría Constante</h3>
+                        <p class="achievement-description">Mantuviste una racha de 30 días de estudio</p>
+                        <div class="achievement-progress">
+                            <div class="progress-bar-small">
+                                <div class="progress-fill-small" style="width: 100%;"></div>
+                            </div>
+                            <span class="progress-text">30/30</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="achievement-item">
+                    <div class="achievement-icon achievement-icon-3">
+                        <svg width="60" height="60" viewBox="0 0 60 60">
+                            <circle cx="30" cy="30" r="24" fill="#00FF88" opacity="0.2" />
+                            <rect x="20" y="20" width="20" height="20" rx="2" fill="none" stroke="#00FF88"
+                                stroke-width="2" />
+                            <path d="M25 30H35M30 25V35" stroke="#00FF88" stroke-width="2" />
+                            <circle cx="23" cy="23" r="2" fill="#00FF88" />
+                            <circle cx="37" cy="23" r="2" fill="#00FF88" />
+                            <circle cx="23" cy="37" r="2" fill="#00FF88" />
+                            <circle cx="37" cy="37" r="2" fill="#00FF88" />
+                        </svg>
+                    </div>
+                    <div class="achievement-content">
+                        <h3 class="achievement-title">Innovador del Aprendizaje</h3>
+                        <p class="achievement-description">Contribuiste con 5 recursos educativos</p>
+                        <div class="achievement-progress">
+                            <div class="progress-bar-small">
+                                <div class="progress-fill-small" style="width: 60%;"></div>
+                            </div>
+                            <span class="progress-text">3/5</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <a href="logros.html" class="view-all-button">
+                Ver todos los logros
+                <svg width="12" height="12" viewBox="0 0 12 12">
+                    <path d="M3 6H9M6 3L9 6L6 9" stroke="#1A1A1A" stroke-width="2" fill="none" />
+                </svg>
+            </a>
+
+            <!-- Ranking Semanal -->
+            <section class="weekly-ranking">
+                <h3 class="ranking-title">Ranking Semanal</h3>
+                <ol class="ranking-list">
+                    <li class="ranking-item ranking-item-1">
+                        <span class="ranking-position">1</span>
+                        <div class="ranking-info">
+                            <span class="ranking-name">[Usuario]</span>
+                            <span class="ranking-label">Rank</span>
+                        </div>
+                    </li>
+                    <li class="ranking-item ranking-item-2">
+                        <span class="ranking-position">2</span>
+                        <div class="ranking-info">
+                            <span class="ranking-name">[Usuario]</span>
+                            <span class="ranking-label">points</span>
+                        </div>
+                    </li>
+                    <li class="ranking-item ranking-item-3">
+                        <span class="ranking-position">3</span>
+                        <div class="ranking-info">
+                            <span class="ranking-name">Valama</span>
+                            <span class="ranking-label">points</span>
+                        </div>
+                    </li>
+                </ol>
+            </section>
+        </aside>
+    </div>
+
+    <footer class="main-footer">
+        <p>&copy; 2026 On LincesConnect. Todos los derechos NO reservados (aún).</p>
+        <nav class="footer-nav">
+            <a href="index.html">Inicio</a>
+            <a href="terminos.html">Términos de uso</a>
+            <a href="privacidad.html">Política de privacidad</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

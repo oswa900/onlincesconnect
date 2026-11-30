@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Perfil del Tutor - On LincesConnect">
+    <title>Perfil del Tutor - On LincesConnect</title>
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="main-header">
+        <div class="header-content">
+            <a href="index.html" class="logo" style="text-decoration: none;">
+                <svg class="logo-icon" width="50" height="50" viewBox="0 0 50 50" fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M25 5L15 15L10 20L15 25L20 30L15 35L10 30L5 35L10 40L15 45L25 35L35 45L40 40L45 35L40 30L35 35L30 30L35 25L40 20L35 15L25 5Z"
+                        fill="#00FF88" />
+                    <circle cx="18" cy="20" r="2" fill="#1A1A1A" />
+                    <circle cx="32" cy="20" r="2" fill="#1A1A1A" />
+                </svg>
+                <div class="logo-text">
+                    <span class="logo-on">On Linces</span><span class="logo-connect">Connect</span>
+                </div>
+            </a>
+
+            <div class="search-container">
+                <svg class="search-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                    <circle cx="8" cy="8" r="6" stroke="#00FF88" stroke-width="2" />
+                    <path d="M12 12L17 17" stroke="#00FF88" stroke-width="2" stroke-linecap="round" />
+                </svg>
+                <input type="search" class="search-input" placeholder="Buscar tutores, recursos o cursos...">
+            </div>
+
+            <nav class="header-nav">
+                <div class="profile-menu-container">
+                    <button class="icon-button" aria-label="Perfil de usuario" id="userProfileTrigger">
+                        <svg width="40" height="40" viewBox="0 0 40 40">
+                            <circle cx="20" cy="20" r="18" fill="#2A2A2A" stroke="#00FF88" stroke-width="2" />
+                            <circle cx="20" cy="16" r="6" fill="#00FF88" />
+                            <path d="M10 32C10 26 14 24 20 24C26 24 30 26 30 32" stroke="#00FF88" stroke-width="2"
+                                stroke-linecap="round" />
+                        </svg>
+                    </button>
+                    <!-- Custom Profile Menu -->
+                    <div class="card profile-menu-card" id="userProfileMenu">
+                        <ul class="list">
+                            <a href="perfil-usuario.html" class="element">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="lucide lucide-user">
+                                    <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+                                    <circle cx="12" cy="7" r="4" />
+                                </svg>
+                                <span class="label">Mi Perfil</span>
+                            </a>
+                            <a href="#" class="element">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="lucide lucide-settings">
+                                    <path
+                                        d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.09a2 2 0 0 1-1-1.74v-.51a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z" />
+                                    <circle cx="12" cy="12" r="3" />
+                                </svg>
+                                <span class="label">Configuración</span>
+                            </a>
+                        </ul>
+                        <div class="separator"></div>
+                        <ul class="list">
+                            <a href="login.html" class="element delete">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="lucide lucide-log-out">
+                                    <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
+                                    <polyline points="16 17 21 12 16 7" />
+                                    <line x1="21" x2="9" y1="12" y2="12" />
+                                </svg>
+                                <span class="label">Cerrar Sesión</span>
+                            </a>
+                        </ul>
+                    </div>
+                </div>
+                <button class="icon-button notification-button" aria-label="Notificaciones">
+                    <svg width="24" height="24" viewBox="0 0 24 24">
+                        <path
+                            d="M12 2C11 2 10 3 10 4V5C7 6 5 8 5 11V16L3 18V19H21V18L19 16V11C19 8 17 6 14 5V4C14 3 13 2 12 2Z"
+                            fill="#00FF88" />
+                        <circle cx="12" cy="21" r="2" fill="#00FF88" />
+                    </svg>
+                    <span class="notification-badge">3</span>
+                </button>
+                <div class="user-dropdown">
+                    <span class="user-greeting">Hola, <strong>[Usuario]</strong></span>
+                    <svg class="dropdown-arrow" width="12" height="8" viewBox="0 0 12 8">
+                        <path d="M1 1L6 6L11 1" stroke="#00FF88" stroke-width="2" fill="none" />
+                    </svg>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <a href="buscar-tutores.html" class="nav-item">
+                <svg class="nav-icon" width="60" height="60" viewBox="0 0 60 60">
+                    <circle cx="30" cy="30" r="20" fill="none" stroke="#00FF88" stroke-width="2" />
+                    <path d="M20 30L28 38L40 22" stroke="#00FF88" stroke-width="2" stroke-linecap="round" />
+                </svg>
+                <span class="nav-label">Volver a Tutores</span>
+            </a>
+        </aside>
+
+        <!-- Contenido Principal -->
+        <main class="main-content">
+            <!-- Header del Perfil -->
+            <div class="session-card" style="margin-bottom: 2rem;">
+                <div style="display: flex; gap: 2rem; align-items: start;">
+                    <!-- Avatar Grande -->
+                    <div style="flex-shrink: 0;">
+                        <div
+                            style="width: 120px; height: 120px; border-radius: 50%; background: var(--color-bg-card); display: flex; align-items: center; justify-content: center; border: 4px solid var(--color-primary);">
+                            <svg width="60" height="60" viewBox="0 0 60 60">
+                                <circle cx="30" cy="22" r="12" fill="#00FF88" />
+                                <path d="M12 52C12 42 19 38 30 38C41 38 48 42 48 52" stroke="#00FF88"
+                                    stroke-width="4" />
+                            </svg>
+                        </div>
+                        <!-- Status Online -->
+                        <div style="text-align: center; margin-top: 0.5rem;">
+                            <span
+                                style="display: inline-flex; align-items: center; gap: 0.5rem; color: var(--color-primary); font-size: 0.9rem;">
+                                <span
+                                    style="width: 10px; height: 10px; background: var(--color-primary); border-radius: 50%; display: inline-block;"></span>
+                                En línea
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- Información del Tutor -->
+                    <div style="flex: 1;">
+                        <h1 class="session-title" style="margin-bottom: 0.5rem; font-size: 2rem;">Dra. Ana García</h1>
+
+                        <!-- Calificación y Reseñas -->
+                        <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem;">
+                            <div style="color: #FFB800; font-size: 1.3rem;">★★★★★</div>
+                            <span style="color: var(--color-text-primary); font-weight: 600;">4.9</span>
+                            <span style="color: var(--color-text-secondary);">(124 reseñas)</span>
+                        </div>
+
+                        <!-- Tags de Especialidad -->
+                        <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem;">
+                            <span class="status-badge status-confirmed">Programación</span>
+                            <span class="status-badge"
+                                style="background: var(--color-bg-card); color: var(--color-text-primary);">Python</span>
+                            <span class="status-badge"
+                                style="background: var(--color-bg-card); color: var(--color-text-primary);">JavaScript</span>
+                            <span class="status-badge"
+                                style="background: var(--color-bg-card); color: var(--color-text-primary);">React</span>
+                        </div>
+
+                        <!-- Estadísticas -->
+                        <div
+                            style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-bottom: 1rem;">
+                            <div>
+                                <div style="color: var(--color-text-muted); font-size: 0.9rem;">Sesiones</div>
+                                <div style="color: var(--color-primary); font-size: 1.5rem; font-weight: 700;">342</div>
+                            </div>
+                            <div>
+                                <div style="color: var(--color-text-muted); font-size: 0.9rem;">Estudiantes</div>
+                                <div style="color: var(--color-primary); font-size: 1.5rem; font-weight: 700;">124</div>
+                            </div>
+                            <div>
+                                <div style="color: var(--color-text-muted); font-size: 0.9rem;">Precio/hora</div>
+                                <div style="color: var(--color-primary); font-size: 1.5rem; font-weight: 700;">$250
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Botón de Agendar -->
+                        <a href="agendar-sesion.html?tutor_id=1" class="session-button"
+                            style="display: inline-flex; align-items: center; gap: 0.5rem; text-decoration: none;">
+                            <svg width="20" height="20" viewBox="0 0 20 20">
+                                <rect x="3" y="4" width="14" height="14" rx="2" fill="none" stroke="#1A1A1A"
+                                    stroke-width="2" />
+                                <path d="M3 8H17M7 2V6M13 2V6" stroke="#1A1A1A" stroke-width="2" />
+                            </svg>
+                            Agendar Sesión
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sobre Mí -->
+            <div class="session-card" style="margin-bottom: 2rem;">
+                <h2 class="session-title" style="margin-bottom: 1rem;">Sobre Mí</h2>
+                <p class="session-tutor" style="line-height: 1.8; margin-bottom: 1rem;">
+                    Soy Doctora en Ciencias de la Computación con más de 10 años de experiencia en desarrollo de
+                    software
+                    y enseñanza. Me apasiona ayudar a estudiantes a comprender conceptos complejos de programación de
+                    manera simple y práctica.
+                </p>
+                <p class="session-tutor" style="line-height: 1.8;">
+                    Especializada en Python, JavaScript y desarrollo web full-stack. He trabajado en empresas como
+                    Google y Microsoft, y actualmente doy clases en el Tecnológico de Monterrey.
+                </p>
+            </div>
+
+            <!-- Experiencia y Educación -->
+            <div class="session-card" style="margin-bottom: 2rem;">
+                <h2 class="session-title" style="margin-bottom: 1.5rem;">Experiencia y Educación</h2>
+
+                <div style="margin-bottom: 2rem;">
+                    <h3 style="color: var(--color-primary); font-size: 1.1rem; margin-bottom: 0.5rem;">🎓 Educación</h3>
+                    <div style="color: var(--color-text-secondary); line-height: 1.8;">
+                        <p style="margin: 0.5rem 0;"><strong style="color: var(--color-text-primary);">Doctorado en
+                                Ciencias de la Computación</strong><br>MIT - 2018</p>
+                        <p style="margin: 0.5rem 0;"><strong style="color: var(--color-text-primary);">Maestría en
+                                Ingeniería de Software</strong><br>Stanford University - 2014</p>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 style="color: var(--color-primary); font-size: 1.1rem; margin-bottom: 0.5rem;">💼 Experiencia
+                    </h3>
+                    <div style="color: var(--color-text-secondary); line-height: 1.8;">
+                        <p style="margin: 0.5rem 0;"><strong style="color: var(--color-text-primary);">Profesora de
+                                Tiempo Completo</strong><br>Tecnológico de Monterrey - 2020-Presente</p>
+                        <p style="margin: 0.5rem 0;"><strong style="color: var(--color-text-primary);">Senior Software
+                                Engineer</strong><br>Google - 2016-2020</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Reseñas -->
+            <div class="session-card">
+                <h2 class="session-title" style="margin-bottom: 1.5rem;">Reseñas de Estudiantes</h2>
+
+                <!-- Reseña 1 -->
+                <div
+                    style="border-bottom: 2px solid var(--color-bg-card); padding-bottom: 1.5rem; margin-bottom: 1.5rem;">
+                    <div
+                        style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 0.5rem;">
+                        <div>
+                            <strong style="color: var(--color-text-primary);">Carlos M.</strong>
+                            <div style="color: #FFB800; font-size: 1rem;">★★★★★</div>
+                        </div>
+                        <span style="color: var(--color-text-muted); font-size: 0.9rem;">Hace 2 días</span>
+                    </div>
+                    <p class="session-tutor" style="margin: 0;">
+                        Excelente tutora! Me ayudó a entender conceptos de Python que llevaba semanas sin comprender.
+                        Muy paciente y clara en sus explicaciones. 100% recomendada.
+                    </p>
+                </div>
+
+                <!-- Reseña 2 -->
+                <div
+                    style="border-bottom: 2px solid var(--color-bg-card); padding-bottom: 1.5rem; margin-bottom: 1.5rem;">
+                    <div
+                        style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 0.5rem;">
+                        <div>
+                            <strong style="color: var(--color-text-primary);">María L.</strong>
+                            <div style="color: #FFB800; font-size: 1rem;">★★★★★</div>
+                        </div>
+                        <span style="color: var(--color-text-muted); font-size: 0.9rem;">Hace 1 semana</span>
+                    </div>
+                    <p class="session-tutor" style="margin: 0;">
+                        Preparación impecable para cada sesión. Me ayudó a pasar mi examen de algoritmos con excelente
+                        calificación.
+                    </p>
+                </div>
+
+                <!-- Reseña 3 -->
+                <div style="padding-bottom: 1.5rem;">
+                    <div
+                        style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 0.5rem;">
+                        <div>
+                            <strong style="color: var(--color-text-primary);">Pedro S.</strong>
+                            <div style="color: #FFB800; font-size: 1rem;">★★★★☆</div>
+                        </div>
+                        <span style="color: var(--color-text-muted); font-size: 0.9rem;">Hace 2 semanas</span>
+                    </div>
+                    <p class="session-tutor" style="margin: 0;">
+                        Muy buena experiencia. Conoce mucho del tema y sabe transmitir el conocimiento de forma
+                        efectiva.
+                    </p>
+                </div>
+
+                <!-- Ver más reseñas -->
+                <button class="nav-item" style="width: 100%; cursor: pointer; margin-top: 1rem;">
+                    Ver todas las reseñas (124)
+                </button>
+            </div>
+        </main>
+
+        <!-- Panel Lateral: Disponibilidad -->
+        <aside class="achievements-panel">
+            <h2 class="panel-title">Disponibilidad</h2>
+
+            <div style="margin-bottom: 2rem;">
+                <h3 style="color: var(--color-primary); font-size: 1rem; margin-bottom: 1rem;">Esta Semana</h3>
+
+                <!-- Días disponibles -->
+                <div style="display: flex; flex-direction: column; gap: 0.75rem;">
+                    <div style="padding: 0.75rem; background: var(--color-bg-card); border-radius: var(--radius-sm);">
+                        <div style="color: var(--color-text-primary); font-weight: 600; margin-bottom: 0.25rem;">Lunes
+                            19</div>
+                        <div style="color: var(--color-text-secondary); font-size: 0.9rem;">3:00 PM - 7:00 PM</div>
+                    </div>
+                    <div style="padding: 0.75rem; background: var(--color-bg-card); border-radius: var(--radius-sm);">
+                        <div style="color: var(--color-text-primary); font-weight: 600; margin-bottom: 0.25rem;">
+                            Miércoles 21</div>
+                        <div style="color: var(--color-text-secondary); font-size: 0.9rem;">2:00 PM - 8:00 PM</div>
+                    </div>
+                    <div style="padding: 0.75rem; background: var(--color-bg-card); border-radius: var(--radius-sm);">
+                        <div style="color: var(--color-text-primary); font-weight: 600; margin-bottom: 0.25rem;">Viernes
+                            23</div>
+                        <div style="color: var(--color-text-secondary); font-size: 0.9rem;">4:00 PM - 9:00 PM</div>
+                    </div>
+                </div>
+            </div>
+
+            <a href="agendar-sesion.html?tutor_id=1" class="session-button"
+                style="width: 100%; text-align: center; text-decoration: none; display: block;">
+                Ver Calendario Completo
+            </a>
+        </aside>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <p>&copy; 2024 On LincesConnect. Todos los derechos reservados.</p>
+        <nav class="footer-nav">
+            <a href="index.html">Inicio</a>
+            <a href="terminos.html">Términos de uso</a>
+            <a href="privacidad.html">Política de privacidad</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

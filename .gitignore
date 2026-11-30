@@ -1,0 +1,17 @@
+# Ignorar archivos de configuración (para no sobreescribir las contraseñas del servidor)
+/config/config.php
+/config.php
+
+# Ignorar archivos del sistema
+.DS_Store
+Thumbs.db
+
+# (Opcional) Ignorar subidas de usuarios si los guardas localmente en uploads/
+/uploads/*
+!/uploads/.gitkeep
+
+# Variables de entorno
+.env
+
+# Dependencias de Composer
+/vendor/

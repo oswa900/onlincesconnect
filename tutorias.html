@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mis tutorías - On LincesConnect">
+    <title>Mis Tutorías - On LincesConnect</title>
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <!--header principal-->
+    <header class="main-header">
+        <div class="header-content">
+            <div class="logo">
+                <svg class="logo-icon" width="50" height="50" viewBox="0 0 50 50" fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M25 5L15 15L10 20L15 25L20 30L15 35L10 30L5 35L10 40L15 45L25 35L35 45L40 40L45 35L40 30L35 35L30 30L35 25L40 20L35 15L25 5Z"
+                        fill="#00FF88" />
+                    <circle cx="18" cy="20" r="2" fill="#1A1A1A" />
+                    <circle cx="32" cy="20" r="2" fill="#1A1A1A" />
+                </svg>
+                <div class="logo-text">
+                    <span class="logo-on">On Linces</span><span class="logo-connect">Connect</span>
+                </div>
+            </div>
+
+            <div class="search-container">
+                <svg class="search-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                    <circle cx="8" cy="8" r="6" stroke="#00FF88" stroke-width="2" />
+                    <path d="M12 12L17 17" stroke="#00FF88" stroke-width="2" stroke-linecap="round" />
+                </svg>
+                <input type="search" class="search-input" placeholder="Buscar tutores, recursos o cursos...">
+            </div>
+
+            <nav class="header-nav">
+                <div class="profile-menu-container">
+                    <button class="icon-button" aria-label="Perfil de usuario" id="userProfileTrigger">
+                        <svg width="40" height="40" viewBox="0 0 40 40">
+                            <circle cx="20" cy="20" r="18" fill="#2A2A2A" stroke="#00FF88" stroke-width="2" />
+                            <circle cx="20" cy="16" r="6" fill="#00FF88" />
+                            <path d="M10 32C10 26 14 24 20 24C26 24 30 26 30 32" stroke="#00FF88" stroke-width="2"
+                                stroke-linecap="round" />
+                        </svg>
+                    </button>
+                    <!-- Custom Profile Menu -->
+                    <div class="card profile-menu-card" id="userProfileMenu">
+                        <ul class="list">
+                            <a href="perfil-usuario.html" class="element">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="lucide lucide-user">
+                                    <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+                                    <circle cx="12" cy="7" r="4" />
+                                </svg>
+                                <span class="label">Mi Perfil</span>
+                            </a>
+                            <a href="#" class="element">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="lucide lucide-settings">
+                                    <path
+                                        d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.09a2 2 0 0 1-1-1.74v-.51a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z" />
+                                    <circle cx="12" cy="12" r="3" />
+                                </svg>
+                                <span class="label">Configuración</span>
+                            </a>
+                        </ul>
+                        <div class="separator"></div>
+                        <ul class="list">
+                            <a href="login.html" class="element delete">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="lucide lucide-log-out">
+                                    <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
+                                    <polyline points="16 17 21 12 16 7" />
+                                    <line x1="21" x2="9" y1="12" y2="12" />
+                                </svg>
+                                <span class="label">Cerrar Sesión</span>
+                            </a>
+                        </ul>
+                    </div>
+                </div>
+                <button class="icon-button notification-button" aria-label="Notificaciones">
+                    <svg width="24" height="24" viewBox="0 0 24 24">
+                        <path
+                            d="M12 2C11 2 10 3 10 4V5C7 6 5 8 5 11V16L3 18V19H21V18L19 16V11C19 8 17 6 14 5V4C14 3 13 2 12 2Z"
+                            fill="#00FF88" />
+                        <circle cx="12" cy="21" r="2" fill="#00FF88" />
+                    </svg>
+                    <span class="notification-badge">3</span>
+                </button>
+                <div class="user-dropdown">
+                    <span class="user-greeting">Hola, <strong>[Usuario]</strong></span>
+                    <svg class="dropdown-arrow" width="12" height="8" viewBox="0 0 12 8">
+                        <path d="M1 1L6 6L11 1" stroke="#00FF88" stroke-width="2" fill="none" />
+                    </svg>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!--contenedor princpial-->
+    <div class="main-container">
+
+        <aside class="sidebar">
+            <h2 class="sidebar-title">Menú Principal</h2>
+
+            <nav class="sidebar-nav">
+                <a href="tutorias.html" class="nav-item">
+                    <svg class="nav-icon" width="60" height="60" viewBox="0 0 60 60">
+                        <rect x="15" y="10" width="30" height="35" rx="2" fill="none" stroke="#00FF88"
+                            stroke-width="2" />
+                        <path d="M20 15H40M20 20H40M20 25H35" stroke="#00FF88" stroke-width="2" />
+                        <circle cx="45" cy="30" r="8" fill="none" stroke="#00FF88" stroke-width="2" />
+                        <path d="M50 35L55 40" stroke="#00FF88" stroke-width="2" />
+                    </svg>
+                    <span class="nav-label">Mis tutorías</span>
+                </a>
+
+                <a href="recursos.html" class="nav-item">
+                    <svg class="nav-icon" width="60" height="60" viewBox="0 0 60 60">
+                        <rect x="10" y="25" width="20" height="25" rx="2" fill="none" stroke="#00FF88"
+                            stroke-width="2" />
+                        <rect x="15" y="20" width="20" height="25" rx="2" fill="none" stroke="#00FF88"
+                            stroke-width="2" />
+                        <rect x="20" y="15" width="20" height="25" rx="2" fill="none" stroke="#00FF88"
+                            stroke-width="2" />
+                        <rect x="25" y="5" width="25" height="18" rx="2" fill="none" stroke="#00FF88"
+                            stroke-width="2" />
+                        <path d="M30 10H45M30 13H45M30 16H40" stroke="#00FF88" stroke-width="1.5" />
+                    </svg>
+                    <span class="nav-label">Recursos educativos</span>
+                </a>
+
+                <a href="logros.html" class="nav-item">
+                    <svg class="nav-icon" width="60" height="60" viewBox="0 0 60 60">
+                        <path d="M30 10L35 25L50 27L38 37L42 52L30 43L18 52L22 37L10 27L25 25L30 10Z" fill="none"
+                            stroke="#00FF88" stroke-width="2" />
+                        <circle cx="42" cy="15" r="5" fill="#00FF88" />
+                        <path d="M20 48Q25 52 30 52Q35 52 40 48" stroke="#00FF88" stroke-width="2" fill="none" />
+                    </svg>
+                    <span class="nav-label">Logros</span>
+                </a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <h1 class="section-title">Mis Tutorías</h1>
+
+            <!--para los filtros -->
+            <!--para los filtros -->
+            <div class="filters-container" style="margin-bottom: 2rem; display: flex; gap: 1rem; flex-wrap: wrap;">
+                <button class="filter-btn" data-filter="all"
+                    style="padding: 0.5rem 1rem; background: #00FF88; color: #1A1A1A; border: none; border-radius: 8px; font-weight: 700; cursor: pointer;">
+                    Todas
+                </button>
+                <button class="filter-btn" data-filter="proximas"
+                    style="padding: 0.5rem 1rem; background: #2A2A2A; color: #00FF88; border: 2px solid #00FF88; border-radius: 8px; font-weight: 700; cursor: pointer;">
+                    Próximas
+                </button>
+                <button class="filter-btn" data-filter="completadas"
+                    style="padding: 0.5rem 1rem; background: #2A2A2A; color: #00FF88; border: 2px solid #00FF88; border-radius: 8px; font-weight: 700; cursor: pointer;">
+                    Completadas
+                </button>
+                <button class="filter-btn" data-filter="canceladas"
+                    style="padding: 0.5rem 1rem; background: #2A2A2A; color: #00FF88; border: 2px solid #00FF88; border-radius: 8px; font-weight: 700; cursor: pointer;">
+                    Canceladas
+                </button>
+            </div>
+
+            <!--lista de tutorías-->
+            <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+
+
+                <article class="session-card" data-status="pending"
+                    style="background: #1A1A1A; border: 2px solid #2A2A2A; border-radius: 16px; padding: 1.5rem; transition: all 0.3s ease;">
+                    <div style="display: grid; grid-template-columns: auto 1fr auto; gap: 1.5rem; align-items: center;">
+                        <div
+                            style="width: 80px; height: 80px; background: #2A2A2A; border-radius: 12px; display: flex; align-items: center; justify-content: center;">
+                            <svg width="50" height="50" viewBox="0 0 50 50">
+                                <rect x="10" y="10" width="30" height="30" rx="4" fill="none" stroke="#00FF88"
+                                    stroke-width="2" />
+                                <path d="M15 20H35M15 25H35M15 30H30" stroke="#00FF88" stroke-width="2" />
+                                <text x="38" y="22" fill="#00FF88" font-size="16"
+                                    font-family="monospace">&lt;/&gt;</text>
+                            </svg>
+                        </div>
+
+                        <div>
+                            <h2 style="color: #00FF88; font-size: 1.3rem; margin: 0 0 0.5rem 0;">Programación en Python
+                                - Primeros pasos</h2>
+                            <p style="color: #B0B0B0; margin: 0.25rem 0;"><strong style="color: white;">Tutor:</strong>
+                                Club de Programación ON Linces</p>
+                            <p style="color: #B0B0B0; margin: 0.25rem 0;"><strong style="color: white;">Fecha:</strong>
+                                Viernes, 20 de Febrero, 15:00 - 17:00</p>
+                            <p style="color: #B0B0B0; margin: 0.25rem 0;"><strong
+                                    style="color: white;">Duración:</strong> 2 horas</p>
+                            <div style="margin-top: 0.5rem;">
+                                <span
+                                    style="padding: 4px 12px; background: #FFB800; color: #1A1A1A; border-radius: 8px; font-size: 0.85rem; font-weight: 700;">PENDIENTE</span>
+                            </div>
+                        </div>
+
+                        <div style="display: flex; flex-direction: column; gap: 0.5rem;">
+                            <a href="sala-sesion.html"
+                                style="padding: 0.75rem 1.5rem; background: #00FF88; color: #1A1A1A; border-radius: 12px; text-decoration: none; font-weight: 700; text-align: center;">
+                                Unirse
+                            </a>
+                            <a href="detalles-tutoria.html"
+                                style="padding: 0.75rem 1.5rem; background: #2A2A2A; color: #00FF88; border: 2px solid #00FF88; border-radius: 12px; text-decoration: none; font-weight: 700; text-align: center;">
+                                Detalles
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+
+                <article class="session-card" data-status="confirmed"
+                    style="background: #1A1A1A; border: 2px solid #2A2A2A; border-radius: 16px; padding: 1.5rem;">
+                    <div style="display: grid; grid-template-columns: auto 1fr auto; gap: 1.5rem; align-items: center;">
+                        <div
+                            style="width: 80px; height: 80px; background: #2A2A2A; border-radius: 12px; display: flex; align-items: center; justify-content: center;">
+                            <svg width="50" height="50" viewBox="0 0 50 50">
+                                <path d="M15 10Q15 25 25 25Q35 25 35 40" stroke="#00FF88" stroke-width="3"
+                                    fill="none" />
+                                <text x="20" y="30" fill="#00FF88" font-size="20">∫</text>
+                            </svg>
+                        </div>
+
+                        <div>
+                            <h3 style="color: #00FF88; font-size: 1.3rem; margin: 0 0 0.5rem 0;">Cálculo Integral</h3>
+                            <p style="color: #B0B0B0; margin: 0.25rem 0;"><strong style="color: white;">Tutor:</strong>
+                                Herrera Morales José Ángel.</p>
+                            <p style="color: #B0B0B0; margin: 0.25rem 0;"><strong style="color: white;">Fecha:</strong>
+                                Domingo, 15 de Febrero, 10:00 - 11:30</p>
+                            <p style="color: #B0B0B0; margin: 0.25rem 0;"><strong
+                                    style="color: white;">Duración:</strong> 1.5 horas</p>
+                            <div style="margin-top: 0.5rem;">
+                                <span
+                                    style="padding: 4px 12px; background: #00FF88; color: #1A1A1A; border-radius: 8px; font-size: 0.85rem; font-weight: 700;">CONFIRMADA</span>
+                            </div>
+                        </div>
+
+                        <div style="display: flex; flex-direction: column; gap: 0.5rem;">
+                            <a href="#"
+                                style="padding: 0.75rem 1.5rem; background: #00FF88; color: #1A1A1A; border-radius: 12px; text-decoration: none; font-weight: 700; text-align: center;">
+                                Unirse
+                            </a>
+                            <a href="#"
+                                style="padding: 0.75rem 1.5rem; background: #2A2A2A; color: #00FF88; border: 2px solid #00FF88; border-radius: 12px; text-decoration: none; font-weight: 700; text-align: center;">
+                                Detalles
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+
+                <article class="session-card" data-status="completed"
+                    style="background: #1A1A1A; border: 2px solid #2A2A2A; border-radius: 16px; padding: 1.5rem;">
+                    <div style="display: grid; grid-template-columns: auto 1fr auto; gap: 1.5rem; align-items: center;">
+                        <div
+                            style="width: 80px; height: 80px; background: #2A2A2A; border-radius: 12px; display: flex; align-items: center; justify-content: center;">
+                            <svg width="50" height="50" viewBox="0 0 50 50">
+                                <circle cx="25" cy="15" r="5" fill="none" stroke="#00FF88" stroke-width="2" />
+                                <circle cx="15" cy="30" r="5" fill="none" stroke="#00FF88" stroke-width="2" />
+                                <circle cx="35" cy="30" r="5" fill="none" stroke="#00FF88" stroke-width="2" />
+                                <line x1="25" y1="20" x2="20" y2="25" stroke="#00FF88" stroke-width="2" />
+                                <line x1="25" y1="20" x2="30" y2="25" stroke="#00FF88" stroke-width="2" />
+                            </svg>
+                        </div>
+
+                        <div>
+                            <h3 style="color: #00FF88; font-size: 1.3rem; margin: 0 0 0.5rem 0;">Química</h3>
+                            <p style="color: #B0B0B0; margin: 0.25rem 0;"><strong style="color: white;">Tutor:</strong>
+                                Valencia Rodríguez Silvana</p>
+                            <p style="color: #B0B0B0; margin: 0.25rem 0;"><strong style="color: white;">Fecha:</strong>
+                                Sábado, 7 de febrero, 12:00 - 13:30</p>
+                            <p style="color: #B0B0B0; margin: 0.25rem 0;"><strong
+                                    style="color: white;">Duración:</strong> 1.5 horas</p>
+                            <div style="margin-top: 0.5rem;">
+                                <span
+                                    style="padding: 4px 12px; background: #808080; color: #1A1A1A; border-radius: 8px; font-size: 0.85rem; font-weight: 700;">COMPLETADA</span>
+                            </div>
+                        </div>
+
+                        <div style="display: flex; flex-direction: column; gap: 0.5rem;">
+                            <a href="#"
+                                style="padding: 0.75rem 1.5rem; background: #2A2A2A; color: #00FF88; border: 2px solid #00FF88; border-radius: 12px; text-decoration: none; font-weight: 700; text-align: center;">
+                                Ver Grabación
+                            </a>
+                            <a href="#"
+                                style="padding: 0.75rem 1.5rem; background: #2A2A2A; color: #00FF88; border: 2px solid #00FF88; border-radius: 12px; text-decoration: none; font-weight: 700; text-align: center;">
+                                Calificar
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+
+                <article class="session-card" data-status="completed"
+                    style="background: #1A1A1A; border: 2px solid #2A2A2A; border-radius: 16px; padding: 1.5rem;">
+                    <div style="display: grid; grid-template-columns: auto 1fr auto; gap: 1.5rem; align-items: center;">
+                        <div
+                            style="width: 80px; height: 80px; background: #2A2A2A; border-radius: 12px; display: flex; align-items: center; justify-content: center;">
+                            <svg width="50" height="50" viewBox="0 0 50 50">
+                                <rect x="15" y="10" width="20" height="30" rx="3" fill="none" stroke="#00FF88"
+                                    stroke-width="2" />
+                                <circle cx="25" cy="20" r="5" fill="none" stroke="#00FF88" stroke-width="2" />
+                                <path d="M25 25V32M20 30H30" stroke="#00FF88" stroke-width="2" />
+                            </svg>
+                        </div>
+
+                        <div>
+                            <h3 style="color: #00FF88; font-size: 1.3rem; margin: 0 0 0.5rem 0;">Física, sesión 3</h3>
+                            <p style="color: #B0B0B0; margin: 0.25rem 0;"><strong style="color: white;">Tutor:</strong>
+                                Roberto Martínez</p>
+                            <p style="color: #B0B0B0; margin: 0.25rem 0;"><strong style="color: white;">Fecha:</strong>
+                                Lunes, 9 de Febrero, 14:00 - 15:30</p>
+                            <p style="color: #B0B0B0; margin: 0.25rem 0;"><strong
+                                    style="color: white;">Duración:</strong> 1.5 horas</p>
+                            <div style="margin-top: 0.5rem;">
+                                <span
+                                    style="padding: 4px 12px; background: #808080; color: #1A1A1A; border-radius: 8px; font-size: 0.85rem; font-weight: 700;">COMPLETADA</span>
+                            </div>
+                        </div>
+
+                        <div style="display: flex; flex-direction: column; gap: 0.5rem;">
+                            <a href="#"
+                                style="padding: 0.75rem 1.5rem; background: #2A2A2A; color: #00FF88; border: 2px solid #00FF88; border-radius: 12px; text-decoration: none; font-weight: 700; text-align: center;">
+                                Ver Grabación
+                            </a>
+                            <a href="#"
+                                style="padding: 0.75rem 1.5rem; background: #2A2A2A; color: #00FF88; border: 2px solid #00FF88; border-radius: 12px; text-decoration: none; font-weight: 700; text-align: center;">
+                                Calificar
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </main>
+
+        <!--panel lateral con las estadisticas -->
+        <aside class="achievements-panel">
+            <h2 class="panel-title">Estadísticas</h2>
+
+            <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+
+
+                <div style="background: #2A2A2A; padding: 1.5rem; border-radius: 12px;">
+                    <div style="text-align: center;">
+                        <p style="color: #808080; font-size: 0.9rem; margin: 0;">Total de Tutorías</p>
+                        <p style="color: #00FF88; font-size: 2.5rem; font-weight: 700; margin: 0.5rem 0;">24</p>
+                    </div>
+                </div>
+
+                <div style="background: #2A2A2A; padding: 1.5rem; border-radius: 12px;">
+                    <div style="text-align: center;">
+                        <p style="color: #808080; font-size: 0.9rem; margin: 0;">Horas Totales</p>
+                        <p style="color: #00FF88; font-size: 2.5rem; font-weight: 700; margin: 0.5rem 0;">36.5</p>
+                    </div>
+                </div>
+
+                <div style="background: #2A2A2A; padding: 1.5rem; border-radius: 12px;">
+                    <div style="text-align: center;">
+                        <p style="color: #808080; font-size: 0.9rem; margin: 0;">Calificación Promedio</p>
+                        <p style="color: #00FF88; font-size: 2.5rem; font-weight: 700; margin: 0.5rem 0;">4.8</p>
+                        <div style="display: flex; justify-content: center; gap: 0.25rem;">
+                            <span style="color: #FFB800; font-size: 1.2rem;">★★★★★</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </aside>
+    </div>
+
+
+
+
+    <footer class="main-footer">
+        <p>&copy; 2026 On LincesConnect. Todos los derechos NO reservados (aún).</p>
+        <nav class="footer-nav">
+            <a href="index.html">Inicio</a>
+            <a href="terminos.html">Términos de uso</a>
+            <a href="privacidad.html">Política de privacidad</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
